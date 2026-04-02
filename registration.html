@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Technology Conference Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f3f3;
+        }
+
+        .form-container {
+            width: 550px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        textarea,
+        select,
+        input[type="file"] {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        textarea {
+            height: 90px;
+            resize: none;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 18px;
+            background-color: #0d6efd;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: #0b5ed7;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>Technology Conference Registration Form</h2>
+
+    <form action="validate.php" method="post" enctype="multipart/form-data">
+
+        <label>Participant Full Name</label>
+        <input type="text" name="fullname">
+
+        <label>Email Address</label>
+        <input type="email" name="email">
+
+        <label>Contact Number</label>
+        <input type="text" name="contact">
+
+        <label>Organization / University</label>
+        <input type="text" name="organization">
+
+        <label>Select Event Session</label>
+        <select name="session">
+            <option value="">Select Session</option>
+            <option value="AI">Artificial Intelligence</option>
+            <option value="Cyber">Cyber Security</option>
+            <option value="Cloud">Cloud Computing</option>
+        </select>
+
+        <label>Event Date</label>
+        <input type="date" name="event_date">
+
+        <label>Areas of Interest</label>
+        <textarea name="interest"></textarea>
+
+        <label>Upload Student ID or Payment Receipt</label>
+        <input type="file" name="document">
+
+        <button type="submit">Register</button>
+
+    </form>
+</div>
+
+</body>
+</html>
